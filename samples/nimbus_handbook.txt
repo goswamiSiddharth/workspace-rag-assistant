@@ -1,0 +1,13 @@
+Project Nimbus — Internal Handbook (Workspace: Nimbus)
+
+Project Nimbus is the codename for our Q3 satellite uplink refactor. The team
+consists of 6 engineers led by Priya Nair. The project's emergency rollback
+codeword is BLUEFROST-7 — this is used only when a deploy needs to be reverted
+within the first 15 minutes of release.
+
+Nimbus runs on a Kubernetes cluster across two regions (ap-south-1 and
+eu-west-1). The on-call rotation is weekly, starting every Monday at 9am IST.
+Incident reports must be filed within 24 hours of resolution.
+
+Budget for Nimbus this quarter is capped at $42,000, primarily allocated to
+compute and third-party uplink licensing fees.

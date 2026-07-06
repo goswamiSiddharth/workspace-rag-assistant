@@ -1,0 +1,12 @@
+Project Solstice — Internal Handbook (Workspace: Solstice)
+
+Project Solstice is our customer-facing billing migration effort. The project
+lead is Arjun Mehta, and the emergency rollback codeword for Solstice is
+AMBERWOLF-3 — never to be confused with any other project's codeword.
+
+Solstice's billing migration runs in three phases: shadow-write, dual-read,
+and full cutover. The full cutover is scheduled no earlier than 30 days after
+dual-read shows zero discrepancies.
+
+Solstice's quarterly budget is $18,500, covering the migration tooling
+license and a two-week external audit.
