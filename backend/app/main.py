@@ -9,7 +9,7 @@ app = FastAPI(title="Multi-Workspace Document Assistant")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # tighten to your deployed frontend origin before shipping
+    allow_origins=["https://workspace-rag-assistant.vercel.app"],  # tighten to your deployed frontend origin before shipping
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
